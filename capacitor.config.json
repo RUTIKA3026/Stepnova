@@ -1,0 +1,6 @@
+{
+  "appId": "com.rutika.stepnova",
+  "appName": "Stepnova",
+  "webDir": "www",
+  "android": { "useLegacyBridge": true }
+}
